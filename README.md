@@ -57,7 +57,7 @@ Em **Ajustes** dá para mudar o nome, a cor e a descrição de cada tipo, criar 
 Funciona como na [Frondosa](https://github.com/joaogabrielmontinirossi-sys/frondosa):
 
 1. **Pasta do Google Drive para computador** (só no `.exe`): o Blocos grava `blocos-sync.json` em `Meu Drive\Blocos` a cada alteração, e o Drive leva aos outros computadores. Se o Google Drive para computador estiver instalado, já começa ligada. Em **Ajustes** dá para desativar, trocar de conta (cada unidade G:, H:… é uma conta) ou escolher outra pasta sincronizada (OneDrive, Dropbox…).
-2. **Conta Google** (`.exe`, site e celular): o mesmo arquivo fica na pasta “Pepsi Doidão Workspace” do seu Google Drive (antes ficava na área privada do aplicativo, que continua lá como cópia de segurança). Precisa de um "ID do cliente OAuth" gratuito, criado uma vez só; o passo a passo está em **Ajustes**. Pode ser o mesmo ID dos outros aplicativos, bastando acrescentar a origem `http://localhost:47893` para o `.exe`.
+2. **Conta Google** (`.exe`, site e celular): o mesmo arquivo fica na área privada do aplicativo no seu Google Drive. Opcional: ligando “Pasta visível no Drive” no Pepsi Doidão Workspace, ele vai para a pasta “Pepsi Doidão Workspace” (a cópia da área privada fica de backup). Precisa de um "ID do cliente OAuth" gratuito, criado uma vez só; o passo a passo está em **Ajustes**. Pode ser o mesmo ID dos outros aplicativos, bastando acrescentar a origem `http://localhost:47893` para o `.exe`.
 
 Alterações feitas em dois aparelhos são mescladas por registro: vale a versão mais recente de cada obra, módulo, bloco, planta ou peça, e as exclusões também são propagadas. Sem sincronização, os dados ficam só no aparelho; use **Ajustes › Exportar backup** para levar tudo a outro lugar.
 
